@@ -1,0 +1,21 @@
+.pcard{background:white;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;border:1px solid #ece9f5;transition:transform .18s, box-shadow .2s;will-change:transform;contain:layout style paint}
+.pcard:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(17,12,45,.12)}
+.pcard:active{transform:translateY(-2px)}
+.pcard-media{position:relative;aspect-ratio:1;background:#faf8ff;overflow:hidden}
+.pcard-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.pcard:hover .pcard-media img{transform:scale(1.06)}
+.pcard-top{position:absolute;top:10px;left:10px;right:10px;display:flex;justify-content:space-between;align-items:center}
+.pcard-discount{background:#ffe500;color:#111;font-weight:900;font-size:12px;padding:6px 8px;border-radius:999px;box-shadow:0 6px 14px rgba(0,0,0,.12)}
+.pcard-fav{width:36px;height:36px;border-radius:999px;border:none;background:white;box-shadow:0 8px 18px rgba(17,12,45,.12);font-size:16px}
+.pcard-fav.on{color:#7000ff}
+.pcard-badge{position:absolute;left:10px;bottom:10px;background:rgba(17,12,45,.88);color:white;font-size:11px;font-weight:700;padding:6px 8px;border-radius:999px}
+.pcard-body{padding:14px 14px 14px;display:flex;flex-direction:column;gap:6px}
+.pcard-title{font-size:13.5px;line-height:1.35;height:36px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;font-weight:600}
+.pcard-meta{font-size:11.5px;color:#6e6a80;display:flex;gap:6px;align-items:center}
+.pcard-meta span{color:#9a95ad}
+.pcard-meta em{margin-left:auto;background:#f4f0ff;color:#7000ff;padding:2px 6px;border-radius:999px;font-style:normal;font-weight:700}
+.pcard-price{display:flex;align-items:baseline;gap:8px}
+.pcard-price .now{font-weight:900;font-size:16px}
+.pcard-price .old{font-size:11px;color:#9a95ad;text-decoration:line-through}
+.pcard-monthly{background:#fff9c4;border:1px solid #ffeea0;font-size:11px;font-weight:800;padding:6px 8px;border-radius:10px;width:fit-content}
+.pcard-cart{margin-top:6px;background:#7000ff;color:white;border:none;padding:10px;border-radius:12px;font-weight:800}

@@ -1,0 +1,9 @@
+.footer{background:#0f0f14;color:#c9c3ea;margin-top:48px;padding:36px 0 20px;border-top:1px solid #1f1f2a}
+.footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:22px}
+.f-brand h3{color:white;letter-spacing:1px}
+.f-brand p{color:#9a95ad;font-size:13px;line-height:1.6;margin-top:8px}
+.f-pay{margin-top:12px;background:white;color:#111;display:inline-block;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:700}
+.footer-grid h4{color:white;margin-bottom:10px}
+.footer-grid a{color:#9a95ad;font-size:13px;display:block;margin:6px 0}
+.footer-bottom{text-align:center;color:#6e6a80;font-size:12px;margin-top:22px;border-top:1px solid #1f1f2a;padding-top:16px}
+@media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
